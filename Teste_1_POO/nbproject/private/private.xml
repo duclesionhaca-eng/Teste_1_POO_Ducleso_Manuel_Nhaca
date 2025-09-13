@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/D:/DUCLA/java/EDA/Teste_1_POO/src/teste_1_poo/Teste_1_POO.java</file>
+            <file>file:/D:/DUCLA/java/EDA/Teste_1_POO/src/model/Pessoa.java</file>
+            <file>file:/D:/DUCLA/java/EDA/Teste_1_POO/src/model/Aluno.java</file>
+            <file>file:/D:/DUCLA/java/EDA/Teste_1_POO/src/model/Professor.java</file>
+            <file>file:/D:/DUCLA/java/EDA/Teste_1_POO/src/control/ControlAluno.java</file>
+            <file>file:/D:/DUCLA/java/EDA/Teste_1_POO/src/control/ControlProfessor.java</file>
+            <file>file:/D:/DUCLA/java/EDA/Teste_1_POO/src/control/ControlDados.java</file>
+            <file>file:/D:/DUCLA/java/EDA/Teste_1_POO/src/control/ControlTurma.java</file>
+            <file>file:/D:/DUCLA/java/EDA/Teste_1_POO/src/model/Turma.java</file>
+            <file>file:/D:/DUCLA/java/EDA/Teste_1_POO/src/view/MenuPrincipal.java</file>
+            <file>file:/D:/DUCLA/java/EDA/Teste_1_POO/src/view/TelaAluno.java</file>
+            <file>file:/D:/DUCLA/java/EDA/Teste_1_POO/src/view/TelaProfessor.java</file>
+        </group>
+    </open-files>
+</project-private>
